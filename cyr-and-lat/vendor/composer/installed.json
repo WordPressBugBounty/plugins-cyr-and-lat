@@ -2,24 +2,24 @@
     "packages": [
         {
             "name": "codeinwp/themeisle-sdk",
-            "version": "3.3.68",
-            "version_normalized": "3.3.68.0",
+            "version": "3.3.74",
+            "version_normalized": "3.3.74.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Codeinwp/themeisle-sdk.git",
-                "reference": "8477d5100ffdddd316a3e51129d775d8854d8a77"
+                "reference": "3131818293a5c08105d443fa7c476cfe339b0299"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/8477d5100ffdddd316a3e51129d775d8854d8a77",
-                "reference": "8477d5100ffdddd316a3e51129d775d8854d8a77",
+                "url": "https://api.github.com/repos/Codeinwp/themeisle-sdk/zipball/3131818293a5c08105d443fa7c476cfe339b0299",
+                "reference": "3131818293a5c08105d443fa7c476cfe339b0299",
                 "shasum": ""
             },
             "require-dev": {
                 "codeinwp/phpcs-ruleset": "dev-main",
                 "yoast/phpunit-polyfills": "^4.0"
             },
-            "time": "2026-10-27T13:38:50+00:00",
+            "time": "2026-11-27T08:23:44+00:00",
             "type": "library",
             "installation-source": "dist",
             "notification-url": "https://packagist.org/downloads/",
@@ -40,7 +40,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Codeinwp/themeisle-sdk/issues",
-                "source": "https://github.com/Codeinwp/themeisle-sdk/tree/v3.3.68"
+                "source": "https://github.com/Codeinwp/themeisle-sdk/tree/v3.3.74"
             },
             "install-path": "../codeinwp/themeisle-sdk"
         }
